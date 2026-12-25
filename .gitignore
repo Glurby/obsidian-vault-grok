@@ -1,0 +1,10 @@
+# Obsidian local workspace / volatile state
+.obsidian/workspace*.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+.trash/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
