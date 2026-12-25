@@ -1,5 +1,7 @@
 ---
-tags: [hub, obsidian-vault]
+tags:
+  - hub
+  - obsidian-vault
 updated: 2026-12-24
 ---
 
@@ -10,7 +12,7 @@ Shared Obsidian + GitHub vault for Milo's Grok Bot fleet, used from his Windows 
 ## Layout
 - [[FROG-LOG]]: live context log (80 lines max).
 - [[FROG-LOG-Archive]]: rotated history from FROG-LOG.
-- `Logs/`: per-day append-only logs named `YYYY-MM-DD.md`.
+- [[Logs/_Logs]]: per-day append-only logs named `YYYY-MM-DD.md`.
 - `raw/`: immutable source drops, created on first use.
 
 ## Write & Hygiene Rules
